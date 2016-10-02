@@ -1,0 +1,1 @@
+See: http://stackoverflow.com/questions/12357854/trigger-rebuild-if-header-changes
